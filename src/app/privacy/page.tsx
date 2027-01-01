@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { AnalyticsOptOut } from '@/components/google-analytics';
 
 export const metadata = {
   title: 'Privacy Policy - HomeU',
@@ -10,7 +11,7 @@ export default function PrivacyPolicyPage() {
     <div className="min-h-screen bg-white">
       <div className="max-w-4xl mx-auto px-6 py-16">
         <h1 className="text-4xl font-bold mb-2">Privacy Policy</h1>
-        <p className="text-muted-foreground mb-8">Last Updated: October 15, 2026</p>
+        <p className="text-muted-foreground mb-8">Last Updated: January 1, 2027</p>
 
         <div className="prose prose-gray max-w-none space-y-8">
           <section>
@@ -44,6 +45,10 @@ export default function PrivacyPolicyPage() {
               <li><strong>Cookies and Tracking:</strong> We use cookies and similar technologies to maintain sessions, remember preferences, and analyze usage patterns</li>
             </ul>
 
+            <p className="mt-4">
+              <strong>Google Analytics.</strong> On our public pages, such as the home and contact pages, Google Analytics counts visits and clicks and shows us which campaigns bring people here. It sets cookies. Google receives the pages you open, campaign tags, your device and browser type, and your approximate location from your IP address. We do not use it on sign-up or account pages, and we do not send it your financial, identity or lease information. We keep its advertising features off, and it stays off if your browser sends the Global Privacy Control signal. <a href="https://policies.google.com/technologies/partner-sites" className="text-blue-600 hover:underline">How Google uses this information</a>. <AnalyticsOptOut />
+            </p>
+
             <h3 className="text-xl font-medium mt-6 mb-3">2.3 Information from Third Parties</h3>
             <ul className="list-disc pl-6 space-y-2">
               <li><strong>Payment Processor (Straddle):</strong> Payment status, transaction confirmations, bank account verification results, and fraud screening results</li>
@@ -75,7 +80,7 @@ export default function PrivacyPolicyPage() {
               <li><strong>Payment Processor (Straddle):</strong> Financial and identity information necessary to process ACH payments, verify bank accounts, and perform KYC checks</li>
               <li><strong>Property Managers:</strong> Payment status, amounts, and dates for rent transactions associated with their properties (we do not share your bank account details with property managers)</li>
               <li><strong>Authentication Provider (Clerk):</strong> Account credentials and session data for secure login</li>
-              <li><strong>Service Providers:</strong> Third-party vendors who assist with hosting, analytics, customer support, and other operational services, subject to confidentiality agreements</li>
+              <li><strong>Service Providers:</strong> Third-party vendors who assist with hosting, analytics (including Google Analytics on our public pages), customer support, and other operational services, subject to confidentiality agreements</li>
               <li><strong>Legal Requirements:</strong> When required by law, subpoena, court order, or government regulation</li>
               <li><strong>Business Transfers:</strong> In connection with a merger, acquisition, or sale of assets, your information may be transferred to the acquiring entity</li>
             </ul>

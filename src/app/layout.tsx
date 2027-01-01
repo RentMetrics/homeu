@@ -3,6 +3,7 @@ import { Inter } from 'next/font/google';
 import localFont from "next/font/local";
 import './globals.css';
 import { Providers } from './providers';
+import { GoogleAnalytics } from '@/components/google-analytics';
 import { Toaster } from 'sonner';
 import { ClerkProvider } from '@clerk/nextjs';
 
@@ -52,6 +53,7 @@ export default function RootLayout({
             {children}
             <Toaster />
           </Providers>
+          <GoogleAnalytics />
         </ClerkProvider>
       </body>
     </html>
